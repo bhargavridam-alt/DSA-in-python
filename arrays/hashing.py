@@ -46,4 +46,3 @@ for i in s:
 for i in d:
     print(hashlist[ord(i)-97])
 # t.c = O(m+n) , s.c = O(26)
-

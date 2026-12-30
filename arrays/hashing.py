@@ -25,3 +25,12 @@ for j in m:
 # t.c = O(m+n) , s.c = O(11)
 
 # dict method.
+x = {}
+for i in n:
+    x[i] = x.get(i,0)+1
+for j in m:
+    if j not in x:
+        print(0)
+    else:
+        print(x[j])
+
